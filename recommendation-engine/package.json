@@ -20,6 +20,6 @@
     "body-parser": "^1.18.2",
     "express": "^4.16.2",
     "nodemailer": "^4.3.1",
-    "twilio": "^3.9.2"
+    "twilio": "^3.84.1"
   }
 }
